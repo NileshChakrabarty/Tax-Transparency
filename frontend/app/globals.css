@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #0f1117;
+  --bg-card: #1a1d27;
+  --bg-card-hover: #1e2131;
+  --border: #2a2d3e;
+  --accent: #6366f1;
+  --accent-glow: rgba(99, 102, 241, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3d52;
+}
+
+/* Cards */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: border-color 0.2s;
+}
+.card:hover {
+  border-color: #3a3d52;
+}
+
+/* Recharts overrides */
+.recharts-text {
+  fill: #94a3b8 !important;
+  font-size: 11px !important;
+}
+.recharts-cartesian-axis-tick-value {
+  fill: #64748b !important;
+}
+.recharts-legend-item-text {
+  color: #94a3b8 !important;
+}
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: #1e2131 !important;
+  border: 1px solid #2a2d3e !important;
+  border-radius: 8px !important;
+  color: #e2e8f0 !important;
+}
